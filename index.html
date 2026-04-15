@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alquiler de Buses Cusco - Rutas y Paraderos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      .glass {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+      }
+      .wsp-float {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: #25d366;
+        color: white;
+        border-radius: 50px;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        box-shadow: 2px 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        transition: transform 0.3s;
+      }
+      .wsp-float:hover {
+        transform: scale(1.1);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 font-sans text-gray-800">
+    <nav
+      class="p-5 glass sticky top-0 z-50 shadow-sm flex justify-between items-center"
+    >
+      <h1 class="text-2xl font-bold text-blue-900">
+        BusCusco <span class="text-orange-500">Express</span>
+      </h1>
+      <ul class="hidden md:flex space-x-6 font-semibold">
+        <li><a href="#" class="hover:text-orange-500">Inicio</a></li>
+        <li><a href="#destinos" class="hover:text-orange-500">Destinos</a></li>
+        <li><a href="#" class="hover:text-orange-500">Nosotros</a></li>
+      </ul>
+    </nav>
+
+    <header
+      class="relative h-[60vh] bg-blue-900 overflow-hidden flex items-center justify-center"
+    >
+      <img
+        src="https://images.unsplash.com/photo-1583454155184-870a1f63aebc?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+        class="absolute inset-0 w-full h-full object-cover opacity-50"
+        alt="Buses Cusco"
+      />
+      <div class="relative text-center text-white px-4">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">
+          Alquiler de Buses en Cusco
+        </h2>
+        <p class="text-xl md:text-2xl">
+          Llegamos a todas las provincias. Información de paraderos actualizada.
+        </p>
+      </div>
+    </header>
+
+    <main id="destinos" class="max-w-7xl mx-auto py-12 px-4">
+      <h3
+        class="text-3xl font-bold text-center mb-10 text-blue-900 underline decoration-orange-500"
+      >
+        Nuestras Rutas Principales
+      </h3>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div
+          class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow"
+        >
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Quillabamba_%28cropped%29.jpg"
+            class="w-full h-48 object-cover"
+            alt="Quillabamba"
+          />
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Cusco — Quillabamba</h4>
+
+            <a
+              href="https://wa.me/519XXXXXXXX?text=Hola,%20deseo%20alquilar%20un%20bus%20para%20Quillabamba"
+              target="_blank"
+              class="block text-center bg-green-500 hover:bg-green-600 text-white font-bold py-2 rounded-lg transition-colors"
+            >
+              <i class="fab fa-whatsapp mr-2"></i>Consultar Precio
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1580619305218-8423a7ef79b4?auto=format&fit=crop&w=500&q=80"
+            class="w-full h-48 object-cover"
+            alt="Urubamba"
+          />
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Cusco — Urubamba</h4>
+
+            <a
+              href="https://wa.me/519XXXXXXXX?text=Hola,%20deseo%20alquilar%20un%20bus%20para%20Urubamba"
+              target="_blank"
+              class="block text-center bg-green-500 hover:bg-green-600 text-white font-bold py-2 rounded-lg transition-colors"
+            >
+              <i class="fab fa-whatsapp mr-2"></i>Consultar Precio
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=500&q=80"
+            class="w-full h-48 object-cover"
+            alt="Calca"
+          />
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Cusco — Calca</h4>
+
+            <a
+              href="https://wa.me/+51967497210?text=Hola,%20deseo%20alquilar%20un%20bus%20para%20Calca"
+              target="_blank"
+              class="block text-center bg-green-500 hover:bg-green-600 text-white font-bold py-2 rounded-lg transition-colors"
+            >
+              <i class="fab fa-whatsapp mr-2"></i>Consultar Precio
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <a href="https://wa.me/+51967497210" class="wsp-float" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer class="bg-blue-900 text-white py-10 text-center">
+      <p>&copy; 2026 BusCusco Express - Servicio de Alquiler de Flotas</p>
+      <p class="text-sm text-blue-300 mt-2">Cusco, Perú</p>
+    </footer>
+  </body>
+</html>
